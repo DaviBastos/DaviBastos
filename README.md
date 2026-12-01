@@ -42,7 +42,8 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na FICR e integrante do 
 | [HeroFit AI](https://github.com/DaviBastos/primeherofit) | Protótipo colaborativo de aplicação web para planos de treino personalizados com inteligência artificial, desenvolvido no Vibe & Build da FICR. [Demonstração](https://primeherofit.lovable.app/) |
 | [Luz para Todos](https://github.com/DaviBastos/Projeto-Luz-para-todos) | Projeto acadêmico voltado ao monitoramento de iluminação pública. |
 | [Atividades Rocketseat](https://github.com/DaviBastos/Atividades-Rocketseat) | Repositório de exercícios e projetos práticos de desenvolvimento web. |
-| SOLARIA | Projeto acadêmico de plataforma de gestão corporativa. |
+| [SOLARIA](https://github.com/anaa-ramos/Residencia-Motiron-2026.2) | Projeto acadêmico colaborativo de plataforma de gestão corporativa. |
+| [ONG PET](https://github.com/valdirluz-dev/projeto_ong_pet) | Projeto colaborativo de gestão de doações e itens necessários para uma ONG de proteção animal. Minha contribuição: desenvolvimento da funcionalidade de gerenciamento do catálogo de itens. |
 
 ## Atividade no GitHub
 
