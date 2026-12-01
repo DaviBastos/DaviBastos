@@ -2,7 +2,7 @@
 
 # Davi Bastos
 
-**Desenvolvimento de Software · ADS / FICR · Embarque Digital**
+**Desenvolvimento de Software · ADS / FICR**
 
 Recife, Pernambuco — Brasil
 
@@ -16,7 +16,7 @@ Recife, Pernambuco — Brasil
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na FICR e integrante do programa Embarque Digital. Tenho interesse em desenvolvimento full stack, arquitetura de software e soluções tecnológicas para problemas reais.
+Sou estudante de Análise e Desenvolvimento de Sistemas na FICR. Tenho interesse em desenvolvimento full stack, arquitetura de software e soluções tecnológicas para problemas reais.
 
 - 🎓 Formação em andamento: Análise e Desenvolvimento de Sistemas.
 - 💻 Desenvolvendo habilidades em aplicações web, programação orientada a objetos e bancos de dados.
